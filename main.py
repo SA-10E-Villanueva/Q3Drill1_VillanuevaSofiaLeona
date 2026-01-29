@@ -6,7 +6,7 @@ def feed_mee(event):
 
     #The amount of apples they can enter...
     if 1 <= applez <= 5:
-        result = "I'M STARVING. MORE!!!"
+        result = "I'M STARVING. FEED ME MORE MORE!!!"
     elif 6 <= applez <= 10:
         result = "OK whatever I get it apples are expensive but it's STILL NOT ENOUGH!"
     elif 11 <= applez <= 20:
@@ -17,3 +17,4 @@ def feed_mee(event):
         result = "I want... Only 1 apple...Or 30 apples... Or anything in between that... Try again..."
 
     document.getElementById("result").innerText = result
+
