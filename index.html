@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feed Me Apples</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        /*I added a background image, changed the font family to Papyrus, 
+        and changed the color scheme to a darker shade of blue.*/
+
+        body {
+            font-family: Papyrus, sans-serif;
+            background: url(https://i.pinimg.com/736x/ee/5e/e2/ee5ee2550819fbf3af35b3a199c41fc7.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            padding: 40px;
+            max-width: 400px;
+            margin: auto;
+            border: 4px groove #25aff0;
+            border-radius: 100px;
+        }
+
+        /*I changed the color of the text to be black to be more readable.*/
+        h2, h4 {
+            text-align: center;
+            color: #000000;
+        }
+
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #25aff0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1683b6;
+        }
+
+        #result {
+            font-weight: bold;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+<!--I changed it from a grade calc to an apple feeding game-->
+    <h2>Feed Me Apples🍎...NOW!</h2>
+    <h4>HINT: I want 1-30 apples ONLY</h4>
+
+    <input id="applez" type="number" min="1" max="30">
+
+    <button py-click="feed_mee">FEED ME</button>
+
+    <p>My verdict: <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
+
+
